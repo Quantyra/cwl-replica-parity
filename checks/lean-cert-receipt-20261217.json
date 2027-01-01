@@ -1,0 +1,1622 @@
+{
+  "paper": "P038",
+  "repo": "cwl-replica-parity",
+  "repo_path": "C:\\Users\\dfred\\Desktop\\Projects\\IGH\\cwl-replica-parity",
+  "lean_dir": "C:\\Users\\dfred\\Desktop\\Projects\\IGH\\cwl-replica-parity\\lean",
+  "timestamp_utc": "2026-12-19T13:43:01Z",
+  "total_wall_sec": 2049.1,
+  "certified_go": false,
+  "certified_pure_go": false,
+  "certified_go_or_notes": false,
+  "compile_and_kernel_ok": true,
+  "blueprint_engine": "opencode_savant_free",
+  "primary_engine": "codex_sol",
+  "final_author_engine": "codex_sol",
+  "host": "cpu-05-worker",
+  "manuscript_file": "manuscript.typ",
+  "manuscript_sha256": "b84c929546fb9ed0ce948e65d25f64d1a551a5b7e852944d234940e41732ca6f",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "compile_result": {
+    "ok": true,
+    "paper": "P038",
+    "host": "cpu-05-worker",
+    "elapsed_sec": 88.72,
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "meta": {
+      "HOST": "cpu-05",
+      "LEAN_VERSION": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+      "MATHLIB_REV": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "DISK_AVAIL": "14592925696",
+      "MEM_EVENTS_BEFORE": "low 0,high 379303,max 0,oom 0,oom_kill 0,oom_group_kill 0,sock_throttled 0"
+    },
+    "post": {
+      "COMPILE_OK": "1",
+      "AXIOM_RC": "0",
+      "CHECKER_RC": "0",
+      "MEM_EVENTS_AFTER": "low 0,high 379303,max 0,oom 0,oom_kill 0,oom_group_kill 0,sock_throttled 0"
+    },
+    "modules": [
+      "Vacuum",
+      "Obstruction",
+      "Sharp",
+      "PulseBase",
+      "Bright",
+      "Pulse",
+      "Quadratures",
+      "DynamicsModes",
+      "Projectors",
+      "Motion",
+      "HamiltonModes",
+      "Hamilton",
+      "Adjustable",
+      "Blocks",
+      "Canonical",
+      "Dynamics",
+      "Dark",
+      "MomentRecurrence",
+      "MixedMoments",
+      "PolynomialMoments",
+      "Moments",
+      "DarkLimit",
+      "Taylor",
+      "EndpointBridge",
+      "Bridge",
+      "Selection",
+      "MixedDerivative",
+      "Labels",
+      "Limits",
+      "SectorFlow",
+      "Replica",
+      "Assembly",
+      "Variation",
+      "LadderVariation",
+      "FirstVariation",
+      "PolynomialJets",
+      "BlockJets",
+      "Calibration",
+      "DecimalErrors",
+      "FockIdentity",
+      "FourForm",
+      "GaussianVariation",
+      "Trajectories",
+      "JointPulse",
+      "PairedLabels",
+      "OccupiedTaylor",
+      "OccupiedDerivative",
+      "PhysicalAssembly",
+      "OccupiedLimits",
+      "ReplicaReflection",
+      "Series"
+    ],
+    "external_imports": [
+      "Mathlib.Algebra.BigOperators.Finsupp.Basic",
+      "Mathlib.Algebra.MvPolynomial.Basic",
+      "Mathlib.Algebra.MvPolynomial.PDeriv",
+      "Mathlib.Algebra.MvPolynomial.Rename",
+      "Mathlib.Algebra.Polynomial.Derivative",
+      "Mathlib.Analysis.Calculus.DSlope",
+      "Mathlib.Analysis.Calculus.Deriv.MeanValue",
+      "Mathlib.Analysis.Complex.Basic",
+      "Mathlib.Analysis.Complex.ExponentialBounds",
+      "Mathlib.Analysis.Normed.Group.Tannery",
+      "Mathlib.Analysis.Real.Pi.Bounds",
+      "Mathlib.Analysis.SpecialFunctions.ExpDeriv",
+      "Mathlib.Analysis.SpecialFunctions.Pow.Continuity",
+      "Mathlib.Analysis.SpecialFunctions.Pow.Deriv",
+      "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+      "Mathlib.Analysis.SpecialFunctions.Stirling",
+      "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
+      "Mathlib.Analysis.SpecificLimits.Basic",
+      "Mathlib.Data.Nat.Choose.Central",
+      "Mathlib.Data.Nat.Choose.Sum",
+      "Mathlib.Data.Nat.Factorial.Basic",
+      "Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus",
+      "Mathlib.Tactic.FieldSimp",
+      "Mathlib.Tactic.GCongr",
+      "Mathlib.Tactic.Linarith",
+      "Mathlib.Tactic.NormNum",
+      "Mathlib.Tactic.Positivity",
+      "Mathlib.Tactic.Ring"
+    ],
+    "file_sha256": {
+      "Adjustable.lean": "7e38df56e3ae83e93c02e6ee316f0221a50dff3733c1d20c08560dbded2ff4c3",
+      "Assembly.lean": "eddb7c9d437d3254d0b6069bad78e9b44b07b0b73ecd20d719314453670b8976",
+      "BlockJets.lean": "88271f18d2dcfbba4a487e2b493dbd4a3d13a54aceda312cb2a190de8ee433a7",
+      "Blocks.lean": "042e1ac555845f1769a3b7ec2c383c4f682307b5786b1415b6a6c6ccaab77c7e",
+      "Bridge.lean": "07dc673dc93e987248a768fcade4d3e2b9d6788c6267e2e293d6977a2a40ed8c",
+      "Bright.lean": "5da3f5860344b3d5f9273f58d86bc88c47ffdee6f3273cd2695fa1764870ccde",
+      "Calibration.lean": "3f75bd2bf1cb667b291663dcff24346622926bd143caf253cf1d94948249067a",
+      "Canonical.lean": "b91dc1f18d9920bdc27d1bf78687dd04d905abe04cbdb21139e1afde4376edbc",
+      "Dark.lean": "49f96cafb73239d9c859b0ac6c283b2e20d901e93e6c17574508dd63119c2d6c",
+      "DarkLimit.lean": "3472b64b49e647f167f2238a7012ae2983d301613704ebabdcf5346bc8ec37ba",
+      "DecimalErrors.lean": "f0ffdf0faf67dcfb70e13f0b6ed9cfe1fffdd7fa57cc832081006b802f0c55c1",
+      "Dynamics.lean": "2b6e0f7612d74a597dde1230fb1c372abbf25175e723fcf0b5333bd6e06cf17d",
+      "DynamicsModes.lean": "7cf0de95614961ee9558fc64c341d76771304e0b1fb564d506b03ae2b49d86e3",
+      "EndpointBridge.lean": "1cd8831cb4750358cfb908dda9dd9a942a754b0ef5034ffcbdb5c1de33b2381b",
+      "FirstVariation.lean": "05d13c44693f1e96dbcd9d282bc02f4b26e2fb5d0ac4b35b2f81f8c4d8784a71",
+      "FockIdentity.lean": "bdddbfe48334bb9cc4dc8e51b133144231e6113fcd72dd2173d7e2401cd60c41",
+      "FourForm.lean": "8762becb166c2e5e4aa9c1e1bfdcebb1398e28749f127424e6289d355d0122b8",
+      "GaussianVariation.lean": "62cf0a92f7293f7a0768f4a69fcb2fbf9990697242b90c57df9c6e14757d7450",
+      "Hamilton.lean": "229656dba53d6024206e2849a60b42dc15ca8410a80a368a7799f3ef0b9e242d",
+      "HamiltonModes.lean": "5af965c3f163f624f63cff8d75cf0f13636c118d3ec4c5f59e2f72e83589ca72",
+      "JointPulse.lean": "695aa2c137088ffdd75f65ef0cf5aa41827f09ef04a63e7230482baa6c483790",
+      "Labels.lean": "23890a2f1cabb6ce61844feedac78238f657fdea060d3949c7f3ece2d4ef6b29",
+      "LadderVariation.lean": "a10f759fe02ab7fc0294eed3ce226eabaf73560e351d93ef1969a32fd1f45587",
+      "Limits.lean": "737e5d07cdbcc6b4b476cd7c8c1543235bbcafa9926917de211cfa9e4c8a852b",
+      "MixedDerivative.lean": "aeee529e3491f6b9473a994940fb91f07904d55050eb7a689f7bf617f6407040",
+      "MixedMoments.lean": "8c80c23be9c164a583d9aeaf7ae117cf0c10c8de8d47ff6fb09e6269871cd1f7",
+      "MomentRecurrence.lean": "432b5ce65c84905409bbf269dfbbb29da64bced906dd74e7e8d39b2ce8bfdc31",
+      "Moments.lean": "bc2b9563a60bf7b036afe60bfd21c8d0fc5cf7fb130bcbc794f056a0db85ed93",
+      "Motion.lean": "6b06c9994da908c0c17c9914ce72dbcf151aecfb035d631ecbce51ceb5671402",
+      "Obstruction.lean": "41a7e4a48dc6a908315de93bb3d54fd1078c5c5751f7a26dcd395d4a76bac5c6",
+      "OccupiedDerivative.lean": "d44c3129cc9e5794be782a2472c9deee3d4fe971d5eebefa291b3d8d7c87570a",
+      "OccupiedLimits.lean": "e9b935704d7e4410399b09bef97fa90cee2cfcba1f61280e874bced4918a4f70",
+      "OccupiedTaylor.lean": "8d4a0128f2bb0daf3e78c7dc48de29a04af87036bdde7dce97c6866aaa74164c",
+      "PairedLabels.lean": "f6cc771521b11cfc1adfc907fca2aa3c9e0b18caebc3c0949c2b95490fff3526",
+      "PhysicalAssembly.lean": "83ec5bdf443feb54f9d3e42330a5d8c8569ccc6567807808e9d402b03d7b8ad2",
+      "PolynomialJets.lean": "7e9892c7a5d970d56543623f81b033a848f61d349016845ae6f51a6309a73584",
+      "PolynomialMoments.lean": "c903d84f6c1960c514d352149a0aa894e021421ad39ee604da6b7a7b4f97f7b3",
+      "Projectors.lean": "3fbdceb2400b813d553d405dd8f72f15c6f6567570125455d6f15553a18acb79",
+      "Pulse.lean": "f7af2759783222eae72aa589c13ea523f46c7e54b08de13002619abae76dd1a3",
+      "PulseBase.lean": "40791817740b5bdf352244c209daf57a3d8608c4c07e6c665a961a5e60fbc9af",
+      "Quadratures.lean": "87f4f97349dcca252df03157f4f4bd317b3b1af359b5ddb96a84d93f8526ddc9",
+      "Replica.lean": "4c1fc1b3f1cf74f08813a87b00e998bc8c96ad4757dc846583ed0cf64a8abcfd",
+      "ReplicaReflection.lean": "68bda273d99fbafe5c3d65c1fabded5435e776dcb282ff1fa02c262af09371f0",
+      "SectorFlow.lean": "071bef9e2c009eb04da4c65ebfc296dc237c91568523e9d2ae3dd30cae4bda76",
+      "Selection.lean": "a60f769c7c20b75baf428a3d38d7d1efd51b2fee62c803f808c0c73a83dc9764",
+      "Series.lean": "6f9bc0835bbe1e10bd2ded758be7219fe536344988e9f5dca404389eb05bcdf8",
+      "Sharp.lean": "d2d727f59db5bc83ea238086e3b3b826b6eb6faae876e4d5893ec67de469cc9a",
+      "Taylor.lean": "ddb04579973e5f17dcaabfeaa37b89b4ab75a05ca17945c6aed68cb106e7c10b",
+      "Trajectories.lean": "f019f8ac9387540d1558bf4a95e896e305dd4999d4073b8be9d218742833e6e0",
+      "Vacuum.lean": "01a088a2dca8de1461e2deb24c0fe3c3d9e68ad3333e382c9ec2e57ab9072e36",
+      "Variation.lean": "dfb5b574496b338867836a34e5b1be2d00f3f593c496ffded1a7b7f5d911e939"
+    },
+    "public_theorem_count": 220,
+    "audited_theorems": {
+      "P038Cert.collective_coeff": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.squarefree_factorial": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.gaussian_coeff": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.higher_degree_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.gaussian_odd": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.gaussian_even": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.vacuum_odd": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.vacuum_even": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.vacuum_one": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.vacuum_two": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.vacuum_four": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.factorial_lower": [
+        "propext",
+        "Quot.sound"
+      ],
+      "P038Cert.vacuum_even_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.initial_value_irrelevant": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.odd_weight": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.even_weight": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.even_weight_lower": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.lower_bound_limit": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.vacuum_nonconvergence": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.tower_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.normalized_tower_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.vacuum_tower_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.stirling_error_limit": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.factorial_ratio_identity": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.factorial_ratio_limit": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.factorial_ratio_root_limit": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.sharp_weight_identity": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.sharp_even_limit": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.zero_pair_even_weight": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.plus_return": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.minus_return": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.alpha_pos": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.optical_hessian": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.exchange_hessian": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.pair_eventually_nonzero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.pulse_obstruction": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.falling_multiplier_le_one": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.bright_correction_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.bounded_amplitude_weight_limit": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.bright_weight_limit": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.normalization_obstruction": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.diagonal_bound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.bright_diagonal_limit": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.root_gap": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.dark_gap": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.ModeCalc.dp": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.ModeCalc.rad0": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.ModeCalc.drad": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.ModeCalc.dfreq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.ModeCalc.dscale": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.modes": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.jdiag": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.jcross": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.stable_near": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.eigen": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.moving": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.flow_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.spectral_solution": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.relative_return": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.terminal_symplectic": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.terminal_unique": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.Adjustable.eigen": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.Adjustable.spectralFlow_nominal": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.Adjustable.stable_nominal": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.Adjustable.moving": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.Adjustable.flow_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.Adjustable.timed_symplectic": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.terminal_blocks": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.terminal_bog": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.pulse_jets": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.spectral_endpoints": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.bin_tail": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.convolution_limit": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.scaleAvg": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.monoAvg": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.cb": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.parts": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.moveAvg": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.evalAvg": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.diagonal_factors": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.leading_square": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.dark_limit": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.smoothEntry": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.regularity": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.pref_regular": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.spectral_remainders": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.root_expansions": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.ordered_roots": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.ratio_expansion": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.spectral_ratio": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.terminal_kernel": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.pulse_endpoints": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.spectral_pulse_endpoints": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.symmetric_parity": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.collective_parity": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.passive_channels": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.passive_counterexample": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.passive_witness": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.parity_tower": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.changed_even": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.changed_limit": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.stable_pulse": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.odd_gaussian": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.symmetric_selection": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.even_return": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.even_product": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.slot_gaussian": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.split_taylor": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.analytic_slots": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.polarized_derivative": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.collective_selection": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.analytic_vacuum": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.balanced": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.occupied_formula": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.mechanical_labels": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.optical_labels": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.local_extraction": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.analytic_changed": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.bright_series": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.vacuum_expansion": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.vacuum_ratios": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.ensemble_solution": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.sn_return": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.force_split": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.complement": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.projections": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.replica_limits": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.assembled_exponents": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.contract_eq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.sector_limits": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.centered_SN": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.sn_projections": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.conversion_witness": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.tensor_kernel": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.reflection_failure": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.beam_splitter": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.timedContinuity": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.duration_stability": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.sn_spectral_flow": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.interaction_integral": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.generator_form": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.bargmann_annihilation": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.bargmann_commutator": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.interaction_symbol": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.liftEval": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.normalEval": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.generator_truncation": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.integrated_entry": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.finite_variation": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.coherent_generator": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.PolyJet.fixed": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.PolyJet.scale": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.PolyJet.add": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.PolyJet.mul": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.PolyJet.exponential": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.AJ.mul": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.AJ.sub": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.AJ.neg": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.AJ.quot": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.AJ.term": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.diagonalJets": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.crossJets": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.detJet": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.restore_norm": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.vacuumJet": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.units_metric": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.coefficient_intervals": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.rounded_coefficients": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.coefficient_identity": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.passive_occupations": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.vacuum_decimal_error": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.ratio_decimal_error": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.polar_coeff": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.entryFormula": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.identity_read": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.terminal_four": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.four_ports": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.fourJet": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.full_symbol": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.spectral_regular": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.spectral_dyson": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.gaussian_variation": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.four_witness": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.physical_variation": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.timed_symplectic": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.sn_conversion_witness": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.physical_sn_spectral_flow": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.physical_duration_stability": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.duration_vacuum_readout": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.duration_vacuum_tensor": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.analytic_duration_stability": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.tower_conversion_witness": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.bilinear_tower": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.Adjustable.continuous_propagate": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.Adjustable.continuous_data": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.Adjustable.joint_stability": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.paired_univ": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.paired_powers": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.local_pair_square_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.matched_product": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.collective_taylor": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.mechanical_derivative": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.optical_derivative": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.assembled_occupied_derivatives": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.ensemble_projection": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.ground_reflection": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.product_channels": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.splitter_limits": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.mechanical_width_power": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.optical_matched_correction": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.analytic_sector_limits": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.broken_reflection": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.ground_modes": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.ground_not_product": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.ground_not_identical": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.generating_function": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.bin_limit": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.diagonal_asymptotic": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.bright_at_one": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "P038Cert.alternative_limits": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "missing_from_audit": [],
+    "hygiene_issues": [],
+    "axiom_violations": [],
+    "compile_ok": true,
+    "axiom_rc": 0,
+    "checker_rc": 0,
+    "compile_output": "---MODULE:Vacuum---\n---MODULE_RC:Vacuum:0:0s(cached)---\n---MODULE:Obstruction---\n---MODULE_RC:Obstruction:0:0s(cached)---\n---MODULE:Sharp---\n---MODULE_RC:Sharp:0:0s(cached)---\n---MODULE:PulseBase---\n---MODULE_RC:PulseBase:0:0s(cached)---\n---MODULE:Bright---\n---MODULE_RC:Bright:0:0s(cached)---\n---MODULE:Pulse---\n---MODULE_RC:Pulse:0:0s(cached)---\n---MODULE:Quadratures---\n---MODULE_RC:Quadratures:0:0s(cached)---\n---MODULE:DynamicsModes---\n---MODULE_RC:DynamicsModes:0:0s(cached)---\n---MODULE:Projectors---\n---MODULE_RC:Projectors:0:0s(cached)---\n---MODULE:Motion---\n---MODULE_RC:Motion:0:0s(cached)---\n---MODULE:HamiltonModes---\n---MODULE_RC:HamiltonModes:0:0s(cached)---\n---MODULE:Hamilton---\n---MODULE_RC:Hamilton:0:0s(cached)---\n---MODULE:Adjustable---\n---MODULE_RC:Adjustable:0:0s(cached)---\n---MODULE:Blocks---\n---MODULE_RC:Blocks:0:0s(cached)---\n---MODULE:Canonical---\n---MODULE_RC:Canonical:0:0s(cached)---\n---MODULE:Dynamics---\n---MODULE_RC:Dynamics:0:0s(cached)---\n---MODULE:Dark---\n---MODULE_RC:Dark:0:0s(cached)---\n---MODULE:MomentRecurrence---\n---MODULE_RC:MomentRecurrence:0:0s(cached)---\n---MODULE:MixedMoments---\n---MODULE_RC:MixedMoments:0:0s(cached)---\n---MODULE:PolynomialMoments---\n---MODULE_RC:PolynomialMoments:0:0s(cached)---\n---MODULE:Moments---\n---MODULE_RC:Moments:0:0s(cached)---\n---MODULE:DarkLimit---\n---MODULE_RC:DarkLimit:0:0s(cached)---\n---MODULE:Taylor---\n---MODULE_RC:Taylor:0:0s(cached)---\n---MODULE:EndpointBridge---\n---MODULE_RC:EndpointBridge:0:0s(cached)---\n---MODULE:Bridge---\n---MODULE_RC:Bridge:0:0s(cached)---\n---MODULE:Selection---\n---MODULE_RC:Selection:0:0s(cached)---\n---MODULE:MixedDerivative---\n---MODULE_RC:MixedDerivative:0:0s(cached)---\n---MODULE:Labels---\n---MODULE_RC:Labels:0:0s(cached)---\n---MODULE:Limits---\n---MODULE_RC:Limits:0:0s(cached)---\n---MODULE:SectorFlow---\n---MODULE_RC:SectorFlow:0:0s(cached)---\n---MODULE:Replica---\n---MODULE_RC:Replica:0:0s(cached)---\n---MODULE:Assembly---\n---MODULE_RC:Assembly:0:0s(cached)---\n---MODULE:Variation---\n---MODULE_RC:Variation:0:0s(cached)---\n---MODULE:LadderVariation---\n---MODULE_RC:LadderVariation:0:0s(cached)---\n---MODULE:FirstVariation---\n---MODULE_RC:FirstVariation:0:0s(cached)---\n---MODULE:PolynomialJets---\n---MODULE_RC:PolynomialJets:0:0s(cached)---\n---MODULE:BlockJets---\n---MODULE_RC:BlockJets:0:0s(cached)---\n---MODULE:Calibration---\n---MODULE_RC:Calibration:0:0s(cached)---\n---MODULE:DecimalErrors---\n---MODULE_RC:DecimalErrors:0:0s(cached)---\n---MODULE:FockIdentity---\n---MODULE_RC:FockIdentity:0:0s(cached)---\n---MODULE:FourForm---\n---MODULE_RC:FourForm:0:0s(cached)---\n---MODULE:GaussianVariation---\n---MODULE_RC:GaussianVariation:0:0s(cached)---\n---MODULE:Trajectories---\n---MODULE_RC:Trajectories:0:0s(cached)---\n---MODULE:JointPulse---\n---MODULE_RC:JointPulse:0:0s(cached)---\n---MODULE:PairedLabels---\n---MODULE_RC:PairedLabels:0:0s(cached)---\n---MODULE:OccupiedTaylor---\n---MODULE_RC:OccupiedTaylor:0:0s(cached)---\n---MODULE:OccupiedDerivative---\n---MODULE_RC:OccupiedDerivative:0:0s(cached)---\n---MODULE:PhysicalAssembly---\n---MODULE_RC:PhysicalAssembly:0:0s(cached)---\n---MODULE:OccupiedLimits---\n---MODULE_RC:OccupiedLimits:0:0s(cached)---\n---MODULE:ReplicaReflection---\n---MODULE_RC:ReplicaReflection:0:0s(cached)---\n---MODULE:Series---\n---MODULE_RC:Series:0:0s(cached)---\n",
+    "axioms_output": "'P038Cert.collective_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.squarefree_factorial' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.gaussian_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.higher_degree_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.gaussian_odd' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.gaussian_even' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.vacuum_odd' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.vacuum_even' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.vacuum_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.vacuum_two' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.vacuum_four' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.factorial_lower' depends on axioms: [propext, Quot.sound]\n'P038Cert.vacuum_even_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.initial_value_irrelevant' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.odd_weight' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.even_weight' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.even_weight_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.lower_bound_limit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.vacuum_nonconvergence' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.tower_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.normalized_tower_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.vacuum_tower_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.stirling_error_limit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.factorial_ratio_identity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.factorial_ratio_limit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.factorial_ratio_root_limit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.sharp_weight_identity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.sharp_even_limit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.zero_pair_even_weight' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.plus_return' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.minus_return' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.alpha_pos' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.optical_hessian' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.exchange_hessian' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.pair_eventually_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.pulse_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.falling_multiplier_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.bright_correction_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.bounded_amplitude_weight_limit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.bright_weight_limit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.normalization_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.diagonal_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.bright_diagonal_limit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.root_gap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.dark_gap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.ModeCalc.dp' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.ModeCalc.rad0' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.ModeCalc.drad' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.ModeCalc.dfreq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.ModeCalc.dscale' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.modes' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.jdiag' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.jcross' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.stable_near' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.eigen' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.moving' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.flow_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.spectral_solution' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.relative_return' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.terminal_symplectic' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.terminal_unique' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.Adjustable.eigen' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.Adjustable.spectralFlow_nominal' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.Adjustable.stable_nominal' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.Adjustable.moving' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.Adjustable.flow_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.Adjustable.timed_symplectic' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.terminal_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.terminal_bog' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.pulse_jets' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.spectral_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.bin_tail' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.convolution_limit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.scaleAvg' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.monoAvg' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.cb' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.parts' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.moveAvg' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.evalAvg' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.diagonal_factors' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.leading_square' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.dark_limit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.smoothEntry' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.regularity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.pref_regular' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.spectral_remainders' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.root_expansions' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.ordered_roots' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.ratio_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.spectral_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.terminal_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.pulse_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.spectral_pulse_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.symmetric_parity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.collective_parity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.passive_channels' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.passive_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.passive_witness' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.parity_tower' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.changed_even' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.changed_limit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.stable_pulse' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.odd_gaussian' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.symmetric_selection' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.even_return' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.even_product' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.slot_gaussian' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.split_taylor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.analytic_slots' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.polarized_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.collective_selection' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.analytic_vacuum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.occupied_formula' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.mechanical_labels' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.optical_labels' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.local_extraction' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.analytic_changed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.bright_series' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.vacuum_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.vacuum_ratios' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.ensemble_solution' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.sn_return' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.force_split' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.complement' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.projections' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.replica_limits' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.assembled_exponents' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.contract_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.sector_limits' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.centered_SN' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.sn_projections' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.conversion_witness' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.tensor_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.reflection_failure' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.beam_splitter' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.timedContinuity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.duration_stability' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.sn_spectral_flow' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.interaction_integral' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.generator_form' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.bargmann_annihilation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.bargmann_commutator' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.interaction_symbol' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.liftEval' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.normalEval' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.generator_truncation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.integrated_entry' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.finite_variation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.coherent_generator' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.PolyJet.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.PolyJet.scale' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.PolyJet.add' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.PolyJet.mul' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.PolyJet.exponential' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.AJ.mul' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.AJ.sub' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.AJ.neg' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.AJ.quot' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.AJ.term' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.diagonalJets' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.crossJets' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.detJet' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.restore_norm' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.vacuumJet' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.units_metric' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.coefficient_intervals' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.rounded_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.coefficient_identity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.passive_occupations' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.vacuum_decimal_error' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.ratio_decimal_error' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.polar_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.entryFormula' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.identity_read' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.terminal_four' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.four_ports' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.fourJet' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.full_symbol' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.spectral_regular' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.spectral_dyson' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.gaussian_variation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.four_witness' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.physical_variation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.timed_symplectic' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.sn_conversion_witness' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.physical_sn_spectral_flow' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.physical_duration_stability' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.duration_vacuum_readout' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.duration_vacuum_tensor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.analytic_duration_stability' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.tower_conversion_witness' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.bilinear_tower' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.Adjustable.continuous_propagate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.Adjustable.continuous_data' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.Adjustable.joint_stability' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.paired_univ' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.paired_powers' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.local_pair_square_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.matched_product' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.collective_taylor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.mechanical_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.optical_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.assembled_occupied_derivatives' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.ensemble_projection' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.ground_reflection' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.product_channels' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.splitter_limits' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.mechanical_width_power' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.optical_matched_correction' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.analytic_sector_limits' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.broken_reflection' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.ground_modes' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.ground_not_product' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.ground_not_identical' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.generating_function' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.bin_limit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.diagonal_asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.bright_at_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'P038Cert.alternative_limits' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "checker_output": "---CHECK:Vacuum---\n---CHECK_RC:Vacuum:0(cached)---\n---CHECK:Obstruction---\n---CHECK_RC:Obstruction:0(cached)---\n---CHECK:Sharp---\n---CHECK_RC:Sharp:0(cached)---\n---CHECK:PulseBase---\n---CHECK_RC:PulseBase:0(cached)---\n---CHECK:Bright---\n---CHECK_RC:Bright:0(cached)---\n---CHECK:Pulse---\n---CHECK_RC:Pulse:0(cached)---\n---CHECK:Quadratures---\n---CHECK_RC:Quadratures:0(cached)---\n---CHECK:DynamicsModes---\n---CHECK_RC:DynamicsModes:0(cached)---\n---CHECK:Projectors---\n---CHECK_RC:Projectors:0(cached)---\n---CHECK:Motion---\n---CHECK_RC:Motion:0(cached)---\n---CHECK:HamiltonModes---\n---CHECK_RC:HamiltonModes:0(cached)---\n---CHECK:Hamilton---\n---CHECK_RC:Hamilton:0(cached)---\n---CHECK:Adjustable---\n---CHECK_RC:Adjustable:0(cached)---\n---CHECK:Blocks---\n---CHECK_RC:Blocks:0(cached)---\n---CHECK:Canonical---\n---CHECK_RC:Canonical:0(cached)---\n---CHECK:Dynamics---\n---CHECK_RC:Dynamics:0(cached)---\n---CHECK:Dark---\n---CHECK_RC:Dark:0(cached)---\n---CHECK:MomentRecurrence---\n---CHECK_RC:MomentRecurrence:0(cached)---\n---CHECK:MixedMoments---\n---CHECK_RC:MixedMoments:0(cached)---\n---CHECK:PolynomialMoments---\n---CHECK_RC:PolynomialMoments:0(cached)---\n---CHECK:Moments---\n---CHECK_RC:Moments:0(cached)---\n---CHECK:DarkLimit---\n---CHECK_RC:DarkLimit:0(cached)---\n---CHECK:Taylor---\n---CHECK_RC:Taylor:0(cached)---\n---CHECK:EndpointBridge---\n---CHECK_RC:EndpointBridge:0(cached)---\n---CHECK:Bridge---\n---CHECK_RC:Bridge:0(cached)---\n---CHECK:Selection---\n---CHECK_RC:Selection:0(cached)---\n---CHECK:MixedDerivative---\n---CHECK_RC:MixedDerivative:0(cached)---\n---CHECK:Labels---\n---CHECK_RC:Labels:0(cached)---\n---CHECK:Limits---\n---CHECK_RC:Limits:0(cached)---\n---CHECK:SectorFlow---\n---CHECK_RC:SectorFlow:0(cached)---\n---CHECK:Replica---\n---CHECK_RC:Replica:0(cached)---\n---CHECK:Assembly---\n---CHECK_RC:Assembly:0(cached)---\n---CHECK:Variation---\n---CHECK_RC:Variation:0(cached)---\n---CHECK:LadderVariation---\n---CHECK_RC:LadderVariation:0(cached)---\n---CHECK:FirstVariation---\n---CHECK_RC:FirstVariation:0(cached)---\n---CHECK:PolynomialJets---\n---CHECK_RC:PolynomialJets:0(cached)---\n---CHECK:BlockJets---\n---CHECK_RC:BlockJets:0(cached)---\n---CHECK:Calibration---\n---CHECK_RC:Calibration:0(cached)---\n---CHECK:DecimalErrors---\n---CHECK_RC:DecimalErrors:0(cached)---\n---CHECK:FockIdentity---\n---CHECK_RC:FockIdentity:0(cached)---\n---CHECK:FourForm---\n---CHECK_RC:FourForm:0(cached)---\n---CHECK:GaussianVariation---\n---CHECK_RC:GaussianVariation:0(cached)---\n---CHECK:Trajectories---\n---CHECK_RC:Trajectories:0(cached)---\n---CHECK:JointPulse---\n---CHECK_RC:JointPulse:0(cached)---\n---CHECK:PairedLabels---\n---CHECK_RC:PairedLabels:0(cached)---\n---CHECK:OccupiedTaylor---\n---CHECK_RC:OccupiedTaylor:0(cached)---\n---CHECK:OccupiedDerivative---\n---CHECK_RC:OccupiedDerivative:0(cached)---\n---CHECK:PhysicalAssembly---\n---CHECK_RC:PhysicalAssembly:0(cached)---\n---CHECK:OccupiedLimits---\n---CHECK_RC:OccupiedLimits:0(cached)---\n---CHECK:ReplicaReflection---\n---CHECK_RC:ReplicaReflection:0(cached)---\n---CHECK:Series---\n---CHECK_RC:Series:0(cached)---\n"
+  },
+  "audits": [
+    {
+      "engine": "claude_sonnet",
+      "family": "anthropic",
+      "model": "sonnet",
+      "verdict": "GO",
+      "parsed": {
+        "verdict": "GO",
+        "blockers": [],
+        "majors": [],
+        "notes": [],
+        "certified_theorems_map": [
+          {
+            "manuscript_claim": "Sec 2: T f+ = 22\u03c0 and T f- = 20\u03c0; exact return of all modes",
+            "lean_theorem": "plus_return, minus_return, relative_return, terminal_unique, spectral_solution",
+            "coverage": "FULL"
+          },
+          {
+            "manuscript_claim": "Sec 2: Hamilton equations, symplecticity, normal-mode eigen relations (incl. variable coupling)",
+            "lean_theorem": "moving, eigen, terminal_symplectic, Adjustable.moving, Adjustable.timed_symplectic",
+            "coverage": "FULL"
+          },
+          {
+            "manuscript_claim": "Sec 2: SN return, centered first moment, one-photon probabilities 1 and 0",
+            "lean_theorem": "sn_return, sn_projections, centered_SN, sn_spectral_flow, physical_sn_spectral_flow",
+            "coverage": "FULL"
+          },
+          {
+            "manuscript_claim": "Sec 3: K_{v,2m+1}=0 and K_{v,2m}=C(2m)!/m!(A/4m)^m",
+            "lean_theorem": "vacuum_odd, vacuum_even, analytic_vacuum",
+            "coverage": "FULL"
+          },
+          {
+            "manuscript_claim": "Sec 3: even weight tends to |A|/e, odd weight is 0, all-integer limit does not exist",
+            "lean_theorem": "sharp_even_limit, odd_weight, vacuum_nonconvergence, alternative_limits",
+            "coverage": "FULL"
+          },
+          {
+            "manuscript_claim": "Sec 3: A = -i\u03b1h + O(h\u00b2), \u03b1 = d\u03b2 > 0, first variation of the collective unitary",
+            "lean_theorem": "interaction_integral, interaction_symbol, coherent_generator, gaussian_variation, physical_variation, pulse_jets, spectral_remainders, alpha_pos",
+            "coverage": "FULL"
+          },
+          {
+            "manuscript_claim": "Sec 3: |A|/e = 0.0553477234h + O(h\u00b2); the printed decimal is a rounding",
+            "lean_theorem": "vacuum_expansion, coefficient_intervals, rounded_coefficients, vacuum_decimal_error",
+            "coverage": "FULL"
+          },
+          {
+            "manuscript_claim": "Sec 3-4: parity selection, collective alternative, passive 3/4-1/4 example",
+            "lean_theorem": "symmetric_selection, collective_parity, passive_channels, passive_witness, splitter_limits, beam_splitter",
+            "coverage": "FULL"
+          },
+          {
+            "manuscript_claim": "Sec 4: product over sectors vanishes via the first factor; 2024 sequence inserted also gives zero",
+            "lean_theorem": "even_return, even_product, parity_tower, vacuum_tower_zero, bilinear_tower",
+            "coverage": "FULL"
+          },
+          {
+            "manuscript_claim": "Sec 4: collective ground state is not a product of one-line states; a single replica reflection breaks the force law",
+            "lean_theorem": "ground_not_product, ground_not_identical, ground_reflection, broken_reflection, reflection_failure",
+            "coverage": "FULL"
+          },
+          {
+            "manuscript_claim": "Sec 5: diagonal generating function and the m_n asymptotics",
+            "lean_theorem": "generating_function, diagonal_asymptotic, dark_limit, convolution_limit, bin_tail",
+            "coverage": "FULL"
+          },
+          {
+            "manuscript_claim": "Sec 5: bright weight w_b = 1 and the correction sum at one, with the (N)_k/N^k coefficients",
+            "lean_theorem": "bright_correction_bound, bright_weight_limit, bright_at_one, bright_series, optical_labels, optical_matched_correction",
+            "coverage": "FULL"
+          },
+          {
+            "manuscript_claim": "Sec 5: w_d/w_b = (Td/(4e(1-d)))\u00b2 h\u00b2 + O(h\u00b3), positive and finite",
+            "lean_theorem": "ratio_expansion, spectral_ratio, analytic_sector_limits, replica_limits, sector_limits, coefficient_identity, ratio_decimal_error",
+            "coverage": "FULL"
+          },
+          {
+            "manuscript_claim": "Sec 5-6: normalization cannot remove the vacuum discrepancy while keeping a nonzero bright probability",
+            "lean_theorem": "normalization_obstruction, vacuum_ratios",
+            "coverage": "FULL"
+          },
+          {
+            "manuscript_claim": "Sec 2-5: end-to-end pulse theorem with Gaussian conversion [5] as an explicit hypothesis",
+            "lean_theorem": "pulse_endpoints, spectral_pulse_endpoints, terminal_kernel, terminal_four",
+            "coverage": "FULL"
+          },
+          {
+            "manuscript_claim": "Sec 6: perturbed-pulse stability in duration and in joint strength and duration",
+            "lean_theorem": "changed_limit, stable_pulse, physical_duration_stability, analytic_duration_stability, duration_stability, joint_stability",
+            "coverage": "FULL"
+          },
+          {
+            "manuscript_claim": "Sec 1,6: passive excitation conservation exhausts the labels",
+            "lean_theorem": "passive_occupations",
+            "coverage": "FULL"
+          }
+        ],
+        "summary": "Every self-contained claim, constant, sign and sharpness witness is proved from first principles, with only the Gaussian conversion [5] passed as an explicit, inhabited hypothesis and disclosed in the headers. Informational: the bright-sector helpers use a proof-technique threshold of 1/4 where the manuscript says \"less than one\", but the main theorems are stated for all small h. Also, the manuscript's printed decimals are exact only as roundings, which Calibration and DecimalErrors state accurately."
+      }
+    },
+    {
+      "engine": "codex_astra",
+      "family": "codex",
+      "model": "gpt-6.3-astra",
+      "verdict": "NO-GO",
+      "parsed": {
+        "verdict": "NO-GO",
+        "blockers": [],
+        "majors": [
+          {
+            "id": "M1",
+            "location": "Section 3, vacuum even-limit decimal expansion",
+            "finding": "The literal equality |A(h)|/e = 0.0553477234 h + O(h^2) is false. The decimal differs strictly from alpha/e, leaving a nonzero linear error.",
+            "evidence": [
+              "P038Cert.vacuum_expansion",
+              "P038Cert.coefficient_intervals",
+              "P038Cert.vacuum_decimal_error"
+            ],
+            "resolution": "Retain alpha/e as the exact leading coefficient and report 0.0553477234 separately as a rounded approximation. No Lean modification is necessary."
+          },
+          {
+            "id": "M2",
+            "location": "Section 5, dark-to-bright ratio decimal expansion",
+            "finding": "The literal equality w_d/w_b = 0.4068100435 h^2 + O(h^3) is false. The rounded coefficient leaves a nonzero quadratic error.",
+            "evidence": [
+              "P038Cert.ratio_expansion",
+              "P038Cert.coefficient_intervals",
+              "P038Cert.ratio_decimal_error"
+            ],
+            "resolution": "Retain (T d / (4 e (1-d)))^2 as the exact leading coefficient and report 0.4068100435 separately as a rounded approximation. No Lean modification is necessary."
+          }
+        ],
+        "notes": [],
+        "certified_theorems_map": [
+          {
+            "manuscript_claim": "Dimensionless coupling and mechanical boundary normalization",
+            "lean_theorem": "P038Cert.units_metric",
+            "coverage": "FULL"
+          },
+          {
+            "manuscript_claim": "Replica force decomposition and coupled Hamiltonian evolution",
+            "lean_theorem": "P038Cert.force_split, P038Cert.ensemble_solution",
+            "coverage": "FULL"
+          },
+          {
+            "manuscript_claim": "Exact eleven-cycle and ten-cycle normal-mode return",
+            "lean_theorem": "P038Cert.plus_return, P038Cert.minus_return, P038Cert.relative_return",
+            "coverage": "FULL"
+          },
+          {
+            "manuscript_claim": "Symplectic evolution and terminal uniqueness",
+            "lean_theorem": "P038Cert.spectral_solution, P038Cert.terminal_symplectic, P038Cert.terminal_unique",
+            "coverage": "FULL"
+          },
+          {
+            "manuscript_claim": "Centered SN trajectory and final optical and mechanical probabilities",
+            "lean_theorem": "P038Cert.physical_sn_spectral_flow, P038Cert.sn_return, P038Cert.sn_projections",
+            "coverage": "FULL"
+          },
+          {
+            "manuscript_claim": "Gaussian terminal conversion under the disclosed external identification",
+            "lean_theorem": "P038Cert.terminal_bog, P038Cert.terminal_kernel, P038Cert.terminal_four, P038Cert.four_ports",
+            "coverage": "FULL"
+          },
+          {
+            "manuscript_claim": "Integrated interaction generator and cancellation of mixed normal-mode terms",
+            "lean_theorem": "P038Cert.interaction_integral, P038Cert.generator_form, P038Cert.interaction_symbol",
+            "coverage": "FULL"
+          },
+          {
+            "manuscript_claim": "Fixed finite-Fock first variation with quadratic remainder and common phase",
+            "lean_theorem": "P038Cert.spectral_regular, P038Cert.spectral_dyson, P038Cert.gaussian_variation, P038Cert.physical_variation",
+            "coverage": "FULL"
+          },
+          {
+            "manuscript_claim": "Incident, outgoing and exchange Hessians with exact signs and coefficients",
+            "lean_theorem": "P038Cert.coherent_generator, P038Cert.full_symbol, P038Cert.spectral_remainders",
+            "coverage": "FULL"
+          },
+          {
+            "manuscript_claim": "Independent-label vacuum derivatives and exact parity-resolved amplitudes",
+            "lean_theorem": "P038Cert.analytic_vacuum, P038Cert.vacuum_odd, P038Cert.vacuum_even",
+            "coverage": "FULL"
+          },
+          {
+            "manuscript_claim": "Sharp Stirling asymptotics and positive even vacuum limit",
+            "lean_theorem": "P038Cert.factorial_ratio_limit, P038Cert.sharp_even_limit, P038Cert.spectral_pulse_endpoints",
+            "coverage": "FULL"
+          },
+          {
+            "manuscript_claim": "Exact symbolic first-order vacuum expansion",
+            "lean_theorem": "P038Cert.vacuum_expansion",
+            "coverage": "FULL"
+          },
+          {
+            "manuscript_claim": "All-integer vacuum nonconvergence",
+            "lean_theorem": "P038Cert.vacuum_nonconvergence, P038Cert.replica_limits",
+            "coverage": "FULL"
+          },
+          {
+            "manuscript_claim": "Broken individual replica reflection and total Gaussian parity selection",
+            "lean_theorem": "P038Cert.broken_reflection, P038Cert.symmetric_selection, P038Cert.polarized_derivative",
+            "coverage": "FULL"
+          },
+          {
+            "manuscript_claim": "Collective one-photon vacuum exclusion and passive counterexample",
+            "lean_theorem": "P038Cert.collective_selection, P038Cert.product_channels, P038Cert.splitter_limits",
+            "coverage": "FULL"
+          },
+          {
+            "manuscript_claim": "Correlated ground preparation and failure of one-line product factorization",
+            "lean_theorem": "P038Cert.ground_modes, P038Cert.ground_not_product, P038Cert.ground_not_identical",
+            "coverage": "FULL"
+          },
+          {
+            "manuscript_claim": "Literal cutoff tower vanishes for even mechanical preparations and for the vacuum sequence",
+            "lean_theorem": "P038Cert.bilinear_tower, P038Cert.parity_tower, P038Cert.vacuum_tower_zero",
+            "coverage": "FULL"
+          },
+          {
+            "manuscript_claim": "Actual occupied tensor-kernel derivatives and mechanical width power",
+            "lean_theorem": "P038Cert.assembled_occupied_derivatives, P038Cert.mechanical_width_power",
+            "coverage": "FULL"
+          },
+          {
+            "manuscript_claim": "Optical matched identity expansion and falling-factorial correction",
+            "lean_theorem": "P038Cert.matched_product, P038Cert.optical_derivative, P038Cert.optical_matched_correction",
+            "coverage": "FULL"
+          },
+          {
+            "manuscript_claim": "Diagonal generating function and normalized inverse-square-root branch",
+            "lean_theorem": "P038Cert.diagonal_factors, P038Cert.generating_function",
+            "coverage": "FULL"
+          },
+          {
+            "manuscript_claim": "Root ordering and both small-shift modulus expansions",
+            "lean_theorem": "P038Cert.ordered_roots, P038Cert.root_expansions",
+            "coverage": "FULL"
+          },
+          {
+            "manuscript_claim": "Binomial tail estimates and full complex diagonal asymptotic",
+            "lean_theorem": "P038Cert.bin_tail, P038Cert.convolution_limit, P038Cert.bin_limit, P038Cert.diagonal_asymptotic",
+            "coverage": "FULL"
+          },
+          {
+            "manuscript_claim": "Bright coefficient majorant and nonzero generating-function limit",
+            "lean_theorem": "P038Cert.diagonal_bound, P038Cert.bright_series, P038Cert.bright_at_one",
+            "coverage": "FULL"
+          },
+          {
+            "manuscript_claim": "Positive fixed-shift dark weight, unit bright weight and their ratio",
+            "lean_theorem": "P038Cert.dark_limit, P038Cert.analytic_sector_limits",
+            "coverage": "FULL"
+          },
+          {
+            "manuscript_claim": "Exact symbolic quadratic ratio expansion with cubic remainder",
+            "lean_theorem": "P038Cert.ratio_expansion",
+            "coverage": "FULL"
+          },
+          {
+            "manuscript_claim": "Ten-place rounding accuracy of both numerical coefficients",
+            "lean_theorem": "P038Cert.coefficient_intervals, P038Cert.rounded_coefficients",
+            "coverage": "FULL"
+          },
+          {
+            "manuscript_claim": "Distinct vacuum-to-bright subsequential limits and normalization obstruction",
+            "lean_theorem": "P038Cert.vacuum_ratios, P038Cert.replica_limits, P038Cert.normalization_obstruction",
+            "coverage": "FULL"
+          },
+          {
+            "manuscript_claim": "Even-only, odd-only and limsup alternatives",
+            "lean_theorem": "P038Cert.sharp_even_limit, P038Cert.alternative_limits",
+            "coverage": "FULL"
+          },
+          {
+            "manuscript_claim": "Perturbed vacuum extraction and relative prefactor normalization",
+            "lean_theorem": "P038Cert.analytic_changed, P038Cert.duration_vacuum_tensor, P038Cert.duration_vacuum_readout, P038Cert.changed_limit",
+            "coverage": "FULL"
+          },
+          {
+            "manuscript_claim": "Joint pulse-strength and duration stability at each sufficiently small fixed positive shift",
+            "lean_theorem": "P038Cert.Adjustable.continuous_data, P038Cert.Adjustable.joint_stability",
+            "coverage": "FULL"
+          }
+        ],
+        "summary": "The substantive mathematical certification is complete on the supplied statements, including the finite-Fock variation and occupied-kernel bridges. Strict certification of the frozen manuscript remains NO-GO solely because two literal decimal asymptotic equalities are formally refuted; separating rounded approximations from the certified exact expansions resolves both defects without changing Lean."
+      }
+    }
+  ],
+  "history": [
+    {
+      "cycle": 1,
+      "session": 1,
+      "engine": "codex_sol",
+      "sec": 780.3,
+      "agent_rc": 124,
+      "compile_ok": false,
+      "ok": false,
+      "thms": 220,
+      "hygiene": 0,
+      "ax_viol": 0,
+      "checker_rc": 1,
+      "reverted_files": []
+    },
+    {
+      "cycle": 1,
+      "session": 2,
+      "engine": "codex_astra",
+      "sec": 469.3,
+      "agent_rc": 0,
+      "compile_ok": true,
+      "ok": true,
+      "thms": 220,
+      "hygiene": 0,
+      "ax_viol": 0,
+      "checker_rc": 0,
+      "reverted_files": []
+    },
+    {
+      "cycle": 2,
+      "session": 1,
+      "engine": "codex_sol",
+      "sec": 360.4,
+      "agent_rc": 0,
+      "compile_ok": true,
+      "ok": true,
+      "thms": 220,
+      "hygiene": 0,
+      "ax_viol": 0,
+      "checker_rc": 0,
+      "reverted_files": []
+    }
+  ]
+}

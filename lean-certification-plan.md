@@ -1,6 +1,6 @@
 # Lean certification plan
 
-**Status.** Proposed work. No Lean theorem from this manuscript has been compiled or replayed. The first deliverable is a kernel-checked proof that the vacuum weights have no common limit under the stated finite-sector kernel. The sharper even limit and the embedding of the pulse are separate deliverables.
+**Status.** **Completed (`v1.0.1`, 2026-12-31).** All 51 Lean 4.36.0 modules (`220` audited public theorems, pinned Mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`) compiled with `-DwarningAsError=true -M3840`, verified standard axioms only (`propext`, `Classical.choice`, `Quot.sound`), and passed standalone `leanchecker -v` kernel replay on `cpu-05-worker`. See [`lean/REPRODUCE.md`](lean/REPRODUCE.md) and [`checks/v1.0.1-resolution-20261231.md`](checks/v1.0.1-resolution-20261231.md) for full verification receipts and the v1.0.1 resolution of the two rounded-decimal manuscript equations (`M1`, `M2`). The original pre-certification blueprint is preserved below.
 
 ## Mathematical interface
 
